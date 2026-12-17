@@ -1,0 +1,104 @@
+{
+  "username": "sathishvit099-ui",
+  "name": "SATHISH",
+  "role": "Sr. DevOps Engineer",
+  "location": "Chennai, India",
+
+  "photo": {
+    "file": "avatar.jpg",
+    "crop": { "left": 365, "top": 0, "size": 600 }
+  },
+
+  "about": [
+    { "type": "feat", "message": "building pike-infra-eaas, modular Azure environments-as-a-service in Bicep", "date": "Dec 2026" },
+    { "type": "learn", "message": "Azure Container Apps", "date": "this week" },
+    { "type": "ship", "message": "reusable Bicep modules for VNet, NSG, Bastion, NAT Gateway and VM with GitHub Actions deploys", "date": "Nov 2026" },
+    { "type": "init", "message": "started my cloud and Infrastructure-as-Code journey", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "Azure", "icon": "azure" },
+    { "name": "Bicep", "icon": "bicep" },
+    { "name": "ARM Templates", "icon": "armtemplates" },
+    { "name": "Azure CLI", "icon": "azurecli" },
+    { "name": "PowerShell", "icon": "powershell" },
+    { "name": "GitHub Actions", "icon": "githubactions" },
+    { "name": "Git", "icon": "git" },
+    { "name": "CodeQL", "icon": "codeql" },
+    { "name": "Azure Load Balancer", "icon": "loadbalancer" },
+    { "name": "Application Gateway", "icon": "appgateway" },
+    { "name": "Azure Virtual Network", "icon": "vnet" },
+    { "name": "Azure SQL", "icon": "azuresql" },
+    { "name": "Azure VMs", "icon": "vm" },
+    { "name": "Azure OpenAI", "icon": "openai" },
+    { "name": "Azure Container Apps", "icon": "containerapps" },
+    { "name": "VS Code", "icon": "vscode" }
+  ],
+
+  "projects": [
+    {
+      "name": "pike-new",
+      "url": "https://github.com/sathishvit099-ui/pike-new",
+      "description": "Modular Azure environment-as-a-service: resource groups, VMs, SQL, load balancers and OpenAI, deployed through GitHub Actions pipelines with linting and CodeQL.",
+      "language": "Bicep",
+      "tags": ["azure", "iac", "ci-cd"]
+    },
+    {
+      "name": "bicep-modules",
+      "url": "https://github.com/sathishvit099-ui/bicep-modules",
+      "description": "Reusable Bicep modules for VNet, NSG, Bastion, NAT Gateway, route tables and VMs, with GitHub Actions workflows to deploy and tear down.",
+      "language": "Bicep",
+      "tags": ["azure", "networking", "github-actions"]
+    },
+    {
+      "name": "sql-ag-2ilb",
+      "url": "https://github.com/sathishvit099-ui/sql-ag-2ilb",
+      "description": "Two internal load balancers for a SQL Server Always On availability group, with environment-specific parameter files.",
+      "language": "Bicep",
+      "tags": ["azure", "sql-server", "load-balancer"]
+    },
+    {
+      "name": "azure-rg-vnet",
+      "url": "https://github.com/sathishvit099-ui/azure-rg-vnet",
+      "description": "A clean starter that provisions a resource group and virtual network using modules and .bicepparam environments.",
+      "language": "Bicep",
+      "tags": ["azure", "networking", "iac"]
+    }
+  ],
+
+  "links": [
+    { "label": "Instagram", "url": "https://www.instagram.com/msathishkumar099/", "icon": "instagram" },
+    { "label": "GitHub", "url": "https://github.com/sathishvit099-ui", "icon": "github" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/sathishkumarcloud/", "icon": "linkedin" },
+    { "label": "Email", "url": "mailto:sathish.vit099@gmail.com", "icon": "gmail" }
+  ],
+
+  "theme": {
+    "light": {
+      "card": "#F0FAFF",
+      "border": "#C5E7F5",
+      "text": "#102A3A",
+      "muted": "#5D7888",
+      "levels": ["#E0F7FF", "#BAE9F7", "#7DD3E8", "#38BDF8", "#0284C7"]
+    },
+    "dark": {
+      "card": "#0B1620",
+      "border": "#1B3A4B",
+      "text": "#E6F7FF",
+      "muted": "#91ADBC",
+      "levels": ["#102A3A", "#164E63", "#0E7490", "#0EA5E9", "#67E8F9"]
+    }
+  },
+
+  "animation": {
+    "header": 14,
+    "about": 12,
+    "stack": 12,
+    "stats": 12,
+    "languages": 12,
+    "streak": 14,
+    "projects": 12,
+    "links": 10,
+    "footer": 12
+  }
+}
