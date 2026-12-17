@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="170 commits, 1 PRs, 0 issues, 0 stars, 12 repos (all time, public)."></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size across public repositories: Bicep 100%."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="153 commits, 1 PRs, 0 issues, 0 stars, 13 repos (all time, public)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages by code size across public repositories: Bicep 63%, PowerShell 24%, JavaScript 13%."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="contributions: 164 (Dec 14, 2025 – Dec 17, 2026); current streak: 0 days (no active streak); longest streak: 3 days (Nov 3 – Nov 5, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="contributions: 167 (Dec 14, 2025 – Dec 17, 2026); current streak: 1 day (Dec 17, 2026); longest streak: 3 days (Nov 3 – Nov 5, 2026)."></picture>
 </p>
 
 <p align="center">
